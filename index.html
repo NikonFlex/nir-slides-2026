@@ -411,16 +411,26 @@
     margin-top: 10px;
   }
   .s2-footer {
-    margin-top: 22px;
-    background: var(--panel);
-    padding: 15px 24px;
-    font-size: 13.2px;
-    line-height: 1.48;
-    color: var(--body);
+    margin-top: 24px;
+    border-top: 3px solid var(--ink);
+    padding-top: 16px;
+    display: grid;
+    grid-template-columns: 118px 1fr;
+    gap: 24px;
+    align-items: baseline;
   }
-  .s2-footer strong {
-    color: var(--ink);
+  .s2-footer-lbl {
+    font-family: 'Oswald', sans-serif;
+    font-size: 22px;
     font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+  }
+  .s2-footer-text {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.46;
+    color: var(--ink);
   }
 
   /* ========== SLIDE 3: CARTOGRAPHY (ALL 30 CITIES, 6 INDUSTRIES) ========== */
@@ -749,15 +759,25 @@
   }
   .s5-footer {
     margin-top: auto;
-    background: var(--panel);
-    padding: 14px 20px;
-    font-size: 12.8px;
-    line-height: 1.45;
-    color: var(--body);
+    border-top: 3px solid var(--ink);
+    padding-top: 14px;
+    display: grid;
+    grid-template-columns: 118px 1fr;
+    gap: 24px;
+    align-items: baseline;
   }
-  .s5-footer strong {
-    color: var(--ink);
+  .s5-footer-lbl {
+    font-family: 'Oswald', sans-serif;
+    font-size: 21px;
     font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+  }
+  .s5-footer-text {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.44;
+    color: var(--ink);
   }
 
   /* Print 16:9 */
@@ -938,7 +958,8 @@
         </div>
 
         <div class="s2-footer">
-          <strong>Вывод:</strong> высокая доля малых городов (72%), их сжатие и масштаб депрессивных площадок обрабатывающей промышленности требуют системной методики выбора новых функций с опорой на ресурс площадки и потребности уровней «город — регион — страна»
+          <div class="s2-footer-lbl">ВЫВОД</div>
+          <div class="s2-footer-text">Высокая доля малых городов (72%), их сжатие и масштаб депрессивных площадок обрабатывающей промышленности требуют системной методики выбора новых функций — с опорой на ресурс территории и потребности уровней «город — регион — страна»</div>
         </div>
       </div>
       <div class="s-num">02 / 05</div>
@@ -1177,7 +1198,8 @@
         </table>
 
         <div class="s5-footer">
-          <strong>Вывод:</strong> полная выборка по всем 6 официальным отраслям обрабатывающей промышленности (6 модельных городов из пула 30) исключает субъективность отбора и задаёт единую систему проверки каждой площадки: исходный ресурс → ограничения СЗЗ/ПЗЗ → спрос «город — регион — страна» → оптимальный сценарий
+          <div class="s5-footer-lbl">ВЫВОД</div>
+          <div class="s5-footer-text">Полная выборка по всем 6 официальным отраслям обрабатывающей промышленности (6 модельных городов из пула 30) исключает субъективность отбора и задаёт единую систему проверки каждой площадки: исходный ресурс → ограничения СЗЗ/ПЗЗ → спрос «город — регион — страна» → оптимальный сценарий</div>
         </div>
       </div>
       <div class="s-num">05 / 05</div>

@@ -211,11 +211,11 @@
     line-height: 1.08;
   }
 
-  /* ========== SLIDE 1: AIRY ARCHITECTURAL COVER (VARIANT 3) ========== */
+  /* ========== SLIDE 1: VARIANT 3 TOP + VARIANT 1 BOTTOM ========== */
   .s1-wrap {
     position: absolute;
-    top: 71px; left: 64px; right: 64px; bottom: 40px;
-    padding-top: 26px;
+    top: 71px; left: 64px; right: 64px; bottom: 28px;
+    padding-top: 24px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -225,7 +225,7 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding-bottom: 18px;
+    padding-bottom: 14px;
   }
   .s1-kicker {
     font-size: 13px;
@@ -239,52 +239,48 @@
     font-family: 'Oswald', sans-serif;
     font-weight: 700;
     text-transform: uppercase;
-    font-size: 54px;
+    font-size: 58px;
     line-height: 1.07;
     letter-spacing: 0.015em;
     color: var(--ink);
-    max-width: 1080px;
+    max-width: 1120px;
   }
-  .s1-authors {
-    margin-top: 28px;
+  .s1-bottom-area {
     display: flex;
-    gap: 56px;
-    font-size: 14px;
-    color: var(--body);
+    flex-direction: column;
   }
-  .s1-authors span {
-    display: block;
-    font-size: 11px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: var(--muted);
-    margin-bottom: 4px;
-  }
-  .s1-authors strong {
-    color: var(--ink);
-    font-weight: 700;
-  }
-  .s1-bottom {
+  .s1-grid {
     border-top: 2px solid var(--ink);
-    padding-top: 24px;
-    min-height: 196px;
+    padding: 22px 0 22px;
     display: grid;
     grid-template-columns: 1fr 1.08fr 1.18fr;
     gap: 44px;
   }
   .s1-col h3 {
     font-family: 'Oswald', sans-serif;
-    font-size: 18px;
+    font-size: 15px;
     font-weight: 700;
     letter-spacing: 0.05em;
-    color: var(--ink);
+    color: var(--muted);
     margin-bottom: 10px;
   }
   .s1-col p {
     font-size: 14px;
-    line-height: 1.52;
+    line-height: 1.5;
     color: var(--body);
+  }
+  .s1-foot {
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13.5px;
+    color: var(--body);
+  }
+  .s1-foot strong {
+    color: var(--ink);
+    font-weight: 700;
   }
 
   /* ========== SLIDE 2: ACTUALITY & STATS (BALANCED AIRY GRID) ========== */
@@ -807,7 +803,7 @@
 
 <main class="deck-wrap" id="deck">
 
-  <!-- ==================== SLIDE 1: TITLE (VARIANT 3) ==================== -->
+  <!-- ==================== SLIDE 1: TITLE (V3 TOP + V1 BOTTOM) ==================== -->
   <section class="slide-shell active" data-slide="1">
     <div class="slide-canvas">
       <div class="s-header">
@@ -824,24 +820,26 @@
             ПРОМЫШЛЕННЫХ ТЕРРИТОРИЙ<br>
             МАЛЫХ ГОРОДОВ РОССИИ
           </h1>
-          <div class="s1-authors">
-            <div><span>Выполнила</span><strong>Шепшинская П. Ю.</strong>, магистрант гр. 3140704/60101</div>
-            <div><span>Научный руководитель</span><strong>Дребезгова М. Ю.</strong>, к.т.н., доц. ВШДиА</div>
-          </div>
         </div>
 
-        <div class="s1-bottom">
-          <div class="s1-col">
-            <h3>ОБЪЕКТ</h3>
-            <p>Депрессивные промышленные территории предприятий обрабатывающей промышленности в планировочной структуре малых городов России (до 50 тыс. чел.)</p>
+        <div class="s1-bottom-area">
+          <div class="s1-grid">
+            <div class="s1-col">
+              <h3>01 | ОБЪЕКТ</h3>
+              <p>Депрессивные промышленные территории предприятий обрабатывающей промышленности в планировочной структуре малых городов России (до 50 тыс. чел.)</p>
+            </div>
+            <div class="s1-col">
+              <h3>02 | ПРЕДМЕТ</h3>
+              <p>Архитектурно-градостроительные особенности депрессивных промтерриторий и закономерности формирования сценариев их функционально-пространственной ревитализации</p>
+            </div>
+            <div class="s1-col">
+              <h3>03 | ЦЕЛЬ</h3>
+              <p>Разработать архитектурно-градостроительную типологию промтерриторий всех 6 отраслей ВРИ 6.0 и методику выбора их перспективного функционального наполнения с учетом уровней "город - регион - страна"</p>
+            </div>
           </div>
-          <div class="s1-col">
-            <h3>ПРЕДМЕТ</h3>
-            <p>Архитектурно-градостроительные особенности депрессивных промтерриторий и закономерности формирования сценариев их функционально-пространственной ревитализации</p>
-          </div>
-          <div class="s1-col">
-            <h3>ЦЕЛЬ</h3>
-            <p>Разработать архитектурно-градостроительную типологию промтерриторий всех 6 отраслей ВРИ 6.0 и методику выбора их перспективного функционального наполнения с учетом уровней "город - регион - страна"</p>
+          <div class="s1-foot">
+            <div><strong>Шепшинская П. Ю.</strong>, магистрант гр. 3140704/60101</div>
+            <div>Научный руководитель: <strong>Дребезгова М. Ю.</strong>, к.т.н., доц. ВШДиА</div>
           </div>
         </div>
       </div>

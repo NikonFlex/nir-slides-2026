@@ -211,69 +211,80 @@
     line-height: 1.08;
   }
 
-  /* ========== SLIDE 1: TITLE (PURE КТ1) ========== */
-  .s1-top {
+  /* ========== SLIDE 1: AIRY ARCHITECTURAL COVER (VARIANT 3) ========== */
+  .s1-wrap {
     position: absolute;
-    top: 71px; left: 64px; right: 64px; height: 308px;
+    top: 71px; left: 64px; right: 64px; bottom: 40px;
+    padding-top: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .s1-top {
+    flex: 1;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    padding-bottom: 18px;
+  }
+  .s1-kicker {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
   }
   .s1-title {
     font-family: 'Oswald', sans-serif;
     font-weight: 700;
     text-transform: uppercase;
-    font-size: 50px;
-    line-height: 1.09;
+    font-size: 54px;
+    line-height: 1.07;
     letter-spacing: 0.015em;
     color: var(--ink);
     max-width: 1080px;
   }
-  .s1-meta {
-    margin-top: 22px;
+  .s1-authors {
+    margin-top: 28px;
+    display: flex;
+    gap: 56px;
     font-size: 14px;
+    color: var(--body);
+  }
+  .s1-authors span {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
     color: var(--muted);
-    font-weight: 500;
-    letter-spacing: 0.01em;
+    margin-bottom: 4px;
+  }
+  .s1-authors strong {
+    color: var(--ink);
+    font-weight: 700;
   }
   .s1-bottom {
-    position: absolute;
-    top: 380px; left: 0; right: 0; bottom: 0;
-    background: var(--panel);
-    padding: 36px 64px 28px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-  }
-  .s1-grid {
+    border-top: 2px solid var(--ink);
+    padding-top: 24px;
+    min-height: 196px;
     display: grid;
-    grid-template-columns: 1fr 1.12fr 1.24fr;
-    gap: 40px;
+    grid-template-columns: 1fr 1.08fr 1.18fr;
+    gap: 44px;
   }
   .s1-col h3 {
     font-family: 'Oswald', sans-serif;
-    font-size: 19px;
+    font-size: 18px;
     font-weight: 700;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.05em;
     color: var(--ink);
-    margin-bottom: 12px;
+    margin-bottom: 10px;
   }
   .s1-col p {
-    font-size: 13.8px;
+    font-size: 14px;
     line-height: 1.52;
     color: var(--body);
-  }
-  .s1-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 13.5px;
-    color: var(--body);
-    font-weight: 600;
-  }
-  .s1-footer span {
-    font-weight: 400;
-    color: var(--muted);
   }
 
   /* ========== SLIDE 2: ACTUALITY & STATS (BALANCED AIRY GRID) ========== */
@@ -796,7 +807,7 @@
 
 <main class="deck-wrap" id="deck">
 
-  <!-- ==================== SLIDE 1: TITLE ==================== -->
+  <!-- ==================== SLIDE 1: TITLE (VARIANT 3) ==================== -->
   <section class="slide-shell active" data-slide="1">
     <div class="slide-canvas">
       <div class="s-header">
@@ -805,35 +816,33 @@
         <div class="s-rule"></div>
       </div>
 
-      <div class="s1-top">
-        <h1 class="s1-title">
-          РЕВИТАЛИЗАЦИЯ ДЕПРЕССИВНЫХ<br>
-          ПРОМЫШЛЕННЫХ ТЕРРИТОРИЙ<br>
-          МАЛЫХ ГОРОДОВ РОССИИ
-        </h1>
-        <div class="s1-meta">
-          Малые города РФ до 50 тыс. чел. (СП 42.13330.2016)  |  Все 6 отраслей обрабатывающей промышленности (ВРИ 6.0 / ОКВЭД 2, разд. C)  |  6 модельных городов
+      <div class="s1-wrap">
+        <div class="s1-top">
+          <div class="s1-kicker">Научно-исследовательская работа | Предварительная тема ВКР</div>
+          <h1 class="s1-title">
+            РЕВИТАЛИЗАЦИЯ ДЕПРЕССИВНЫХ<br>
+            ПРОМЫШЛЕННЫХ ТЕРРИТОРИЙ<br>
+            МАЛЫХ ГОРОДОВ РОССИИ
+          </h1>
+          <div class="s1-authors">
+            <div><span>Выполнила</span><strong>Шепшинская П. Ю.</strong>, магистрант гр. 3140704/60101</div>
+            <div><span>Научный руководитель</span><strong>Дребезгова М. Ю.</strong>, к.т.н., доц. ВШДиА</div>
+          </div>
         </div>
-      </div>
 
-      <div class="s1-bottom">
-        <div class="s1-grid">
+        <div class="s1-bottom">
           <div class="s1-col">
             <h3>ОБЪЕКТ</h3>
-            <p>Депрессивные промышленные территории предприятий обрабатывающей промышленности в планировочной структуре малых городов России (численностью до 50 тыс. человек)</p>
+            <p>Депрессивные промышленные территории предприятий обрабатывающей промышленности в планировочной структуре малых городов России (до 50 тыс. чел.)</p>
           </div>
           <div class="s1-col">
             <h3>ПРЕДМЕТ</h3>
-            <p>Архитектурно-градостроительные особенности депрессивных промышленных территорий и закономерности формирования сценариев их функционально-пространственной ревитализации в условиях малых городов</p>
+            <p>Архитектурно-градостроительные особенности депрессивных промтерриторий и закономерности формирования сценариев их функционально-пространственной ревитализации</p>
           </div>
           <div class="s1-col">
             <h3>ЦЕЛЬ</h3>
-            <p>Разработать архитектурно-градостроительную типологию депрессивных промтерриторий всех 6 обрабатывающих отраслей малых городов РФ и методику определения их перспективного функционального наполнения на основе преемственности функций и потребностей города, региона и страны</p>
+            <p>Разработать архитектурно-градостроительную типологию промтерриторий всех 6 отраслей ВРИ 6.0 и методику выбора их перспективного функционального наполнения с учетом уровней "город - регион - страна"</p>
           </div>
-        </div>
-        <div class="s1-footer">
-          <div>Шепшинская П. Ю., магистрант гр. 3140704/60101</div>
-          <div><span>Научный руководитель:</span> к.т.н., доц. ВШДиА Дребезгова М. Ю.</div>
         </div>
       </div>
       <div class="s-num">01 / 06</div>

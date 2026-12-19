@@ -656,8 +656,13 @@
   }
   .vri-table {
     width: 100%;
+    flex: 1;
+    height: 100%;
     border-collapse: collapse;
-    font-size: 12.4px;
+    font-size: 12.6px;
+  }
+  .vri-table thead tr {
+    height: 30px;
   }
   .vri-table th {
     font-family: 'Oswald', sans-serif;
@@ -667,15 +672,18 @@
     text-transform: uppercase;
     text-align: left;
     color: var(--ink);
-    padding: 0 12px 10px 0;
+    padding: 0 14px 10px 0;
     border-bottom: 2px solid var(--ink);
   }
   .vri-table td {
-    padding: 15px 14px 15px 0;
+    padding: 0 14px 0 0;
     border-bottom: 1px solid var(--line);
     vertical-align: middle;
     line-height: 1.42;
     color: var(--body);
+  }
+  .vri-table tbody tr:last-child td {
+    border-bottom: none;
   }
   .vri-code-cell {
     font-family: 'Oswald', sans-serif;
@@ -701,13 +709,14 @@
     margin-top: 2px;
   }
   .s5-footer {
-    margin-top: auto;
+    margin-top: 0;
     border-top: 2px solid var(--ink);
-    padding: 16px 0 16px;
+    padding: 18px 0 18px;
     display: grid;
     grid-template-columns: 118px 1fr;
     gap: 24px;
     align-items: center;
+    flex-shrink: 0;
   }
   .s5-footer-lbl {
     font-family: 'Oswald', sans-serif;

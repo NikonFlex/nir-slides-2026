@@ -279,8 +279,8 @@
   /* ========== SLIDE 2: ACTUALITY & STATS (BALANCED AIRY GRID) ========== */
   .s2-wrap {
     position: absolute;
-    top: 71px; left: 64px; right: 64px; bottom: 28px;
-    padding-top: 26px;
+    top: 71px; left: 64px; right: 64px; bottom: 44px;
+    padding-top: 22px;
     display: flex;
     flex-direction: column;
   }
@@ -298,8 +298,9 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
-    gap: 28px 60px;
+    gap: 20px 60px;
     flex: 1;
+    min-height: 0;
   }
   .s2-cell {
     border-top: 1px solid var(--line);
@@ -413,11 +414,12 @@
   .s2-footer {
     margin-top: 20px;
     border-top: 2px solid var(--ink);
-    padding: 18px 0 18px;
+    padding: 26px 0 0;
     display: grid;
     grid-template-columns: 118px 1fr;
     gap: 24px;
     align-items: baseline;
+    flex-shrink: 0;
   }
   .s2-footer-lbl {
     font-family: 'Oswald', sans-serif;
@@ -696,8 +698,8 @@
   /* ========== SLIDE 5: 6 VRI INDUSTRIES (CLEAN ARCHITECTURAL TABLE) ========== */
   .s5-wrap {
     position: absolute;
-    top: 71px; left: 64px; right: 64px; bottom: 26px;
-    padding-top: 26px;
+    top: 71px; left: 64px; right: 64px; bottom: 44px;
+    padding-top: 22px;
     display: flex;
     flex-direction: column;
   }
@@ -760,11 +762,12 @@
   .s5-footer {
     margin-top: auto;
     border-top: 2px solid var(--ink);
-    padding: 16px 0 16px;
+    padding: 22px 0 0;
     display: grid;
     grid-template-columns: 118px 1fr;
     gap: 24px;
     align-items: baseline;
+    flex-shrink: 0;
   }
   .s5-footer-lbl {
     font-family: 'Oswald', sans-serif;

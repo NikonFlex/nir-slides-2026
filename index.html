@@ -15,11 +15,13 @@
     --body: #3A3A3A;
     --muted: #6A6A6A;
     --line: #E0E0DC;
-    /* Спокойные приглушённые цвета только для карты */
-    --red: #AE2120;
-    --amber: #C47A1C;
-    --olive: #879424;
-    --steel: #3D647A;
+    /* Спокойные приглушённые цвета только для карты и мини-маркеров отраслей */
+    --c62: #AE2120;
+    --c63: #C47A1C;
+    --c64: #7D8B24;
+    --c65: #76547B;
+    --c66: #7A6352;
+    --c611: #3D647A;
     --canvas-bg: #1B1B1B;
   }
 
@@ -346,7 +348,6 @@
     line-height: 1.4;
   }
 
-  /* Clean 2x2 white KPI cards (exact КТ1 Slide 2) */
   .kpi-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -393,10 +394,10 @@
     margin-top: 12px;
   }
 
-  /* ========== SLIDE 3: CARTOGRAPHY (QUIET КТ1 MAP) ========== */
+  /* ========== SLIDE 3: CARTOGRAPHY (ALL 30 CITIES, 6 INDUSTRIES) ========== */
   .s3-left {
     position: absolute;
-    top: 71px; left: 0; width: 874px; bottom: 0;
+    top: 71px; left: 0; width: 856px; bottom: 0;
     padding: 26px 20px 22px 64px;
     display: flex;
     flex-direction: column;
@@ -405,7 +406,7 @@
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
-    gap: 16px;
+    gap: 14px;
     margin-bottom: 12px;
   }
   .s3-sub {
@@ -416,6 +417,7 @@
   .s3-controls {
     display: flex;
     gap: 4px;
+    flex-shrink: 0;
   }
   .map-btn {
     font-family: 'Manrope', sans-serif;
@@ -457,11 +459,11 @@
   }
   .city-dot circle.core {
     stroke: #FBFBFA;
-    stroke-width: 1.5;
+    stroke-width: 1.4;
   }
   .city-dot circle.ring {
     fill: none;
-    stroke-width: 1.4;
+    stroke-width: 1.3;
     opacity: 0;
   }
   .city-dot.featured circle.ring {
@@ -472,24 +474,24 @@
   }
   .city-label {
     font-family: 'Manrope', sans-serif;
-    font-size: 9.5px;
+    font-size: 9px;
     font-weight: 600;
     fill: #2A2A2A;
     pointer-events: none;
     paint-order: stroke;
     stroke: #FBFBFA;
-    stroke-width: 3px;
+    stroke-width: 2.8px;
     stroke-linejoin: round;
   }
   .city-label.zoom-only { display: none; }
   .map-stage.zoomed .city-label.zoom-only { display: inline; }
-  .map-stage.zoomed .city-label { font-size: 4.8px; stroke-width: 1.3px; }
+  .map-stage.zoomed .city-label { font-size: 4.6px; stroke-width: 1.2px; }
 
   .city-tooltip {
     position: absolute;
     right: 8px;
     bottom: 8px;
-    width: 290px;
+    width: 295px;
     background: var(--ink);
     color: var(--bg);
     padding: 12px 14px;
@@ -517,69 +519,69 @@
 
   .s3-right {
     position: absolute;
-    top: 71px; right: 0; width: 406px; bottom: 0;
+    top: 71px; right: 0; width: 424px; bottom: 0;
     background: var(--panel);
-    padding: 32px 42px 26px 34px;
+    padding: 26px 40px 24px 32px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
   }
   .s3-right-title {
     font-family: 'Oswald', sans-serif;
-    font-size: 18px;
+    font-size: 17px;
     font-weight: 700;
     letter-spacing: 0.03em;
     color: var(--ink);
-    margin-bottom: 16px;
+    margin-bottom: 10px;
   }
   .legend-list {
     display: flex;
     flex-direction: column;
   }
   .legend-item {
-    padding: 12px 0;
+    padding: 8px 0;
     border-top: 1px solid #D8D8D4;
     display: flex;
     align-items: flex-start;
-    gap: 12px;
+    gap: 10px;
   }
   .legend-dot {
-    width: 10px;
-    height: 10px;
+    width: 9px;
+    height: 9px;
     border-radius: 50%;
     margin-top: 4px;
     flex-shrink: 0;
   }
   .legend-text strong {
     display: block;
-    font-size: 13px;
+    font-size: 12.2px;
     font-weight: 700;
     color: var(--ink);
-    margin-bottom: 3px;
+    margin-bottom: 1px;
   }
   .legend-text span {
-    font-size: 11.5px;
+    font-size: 10.8px;
     color: var(--muted);
-    line-height: 1.38;
+    line-height: 1.32;
     display: block;
   }
   .kits-section {
-    padding-top: 16px;
+    padding-top: 12px;
     border-top: 2px solid var(--ink);
   }
   .kits-section h4 {
     font-family: 'Oswald', sans-serif;
-    font-size: 14px;
+    font-size: 13.5px;
     letter-spacing: 0.04em;
     text-transform: uppercase;
     color: var(--ink);
-    margin-bottom: 8px;
+    margin-bottom: 6px;
   }
   .kit-row {
-    font-size: 11.8px;
-    line-height: 1.44;
+    font-size: 11.2px;
+    line-height: 1.38;
     color: var(--body);
-    margin-bottom: 6px;
+    margin-bottom: 5px;
   }
   .kit-row:last-child { margin-bottom: 0; }
   .kit-row strong { color: var(--ink); }
@@ -796,7 +798,7 @@
           МАЛЫХ ГОРОДОВ РОССИИ
         </h1>
         <div class="s1-meta">
-          Малые города РФ до 50 тыс. чел. (СП 42.13330.2016) &nbsp;·&nbsp; 6 отраслей обрабатывающей промышленности (ВРИ 6.0 / ОКВЭД 2, разд. C)
+          Малые города РФ до 50 тыс. чел. (СП 42.13330.2016) &nbsp;·&nbsp; Все 6 отраслей обрабатывающей промышленности (ВРИ 6.0 / ОКВЭД 2, разд. C) &nbsp;·&nbsp; 6 модельных городов
         </div>
       </div>
 
@@ -812,7 +814,7 @@
           </div>
           <div class="s1-col">
             <h3>ЦЕЛЬ</h3>
-            <p>Разработать архитектурно-градостроительную типологию депрессивных промтерриторий обрабатывающих отраслей малых городов РФ и методику определения их нового функционального наполнения с учётом преемственности функций и потребностей города, региона и страны.</p>
+            <p>Разработать архитектурно-градостроительную типологию депрессивных промтерриторий всех 6 обрабатывающих отраслей малых городов РФ и методику определения их перспективного функционального наполнения на основе преемственности функций и потребностей города, региона и страны.</p>
           </div>
         </div>
         <div class="s1-footer">
@@ -858,6 +860,15 @@
 
           <div class="bar-row">
             <div class="bar-label">
+              <div class="city">Уварово</div>
+              <div class="fac">Уваровский химзавод, нач. 2000-х · ВРИ 6.5</div>
+            </div>
+            <div class="bar-track"><div class="bar-fill" style="width: 62%;"></div></div>
+            <div class="bar-val">≈ −31%</div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-label">
               <div class="city">Волхов (ЛО)</div>
               <div class="fac">алюминиевый завод, 2013 · ВРИ 6.2</div>
             </div>
@@ -881,15 +892,6 @@
             </div>
             <div class="bar-track"><div class="bar-fill" style="width: 48%;"></div></div>
             <div class="bar-val">−24%</div>
-          </div>
-
-          <div class="bar-row">
-            <div class="bar-label">
-              <div class="city">Пикалёво (ЛО)</div>
-              <div class="fac">глинозёмный завод, 2008 · ВРИ 6.2</div>
-            </div>
-            <div class="bar-track"><div class="bar-fill" style="width: 36%;"></div></div>
-            <div class="bar-val">−18%</div>
           </div>
         </div>
 
@@ -944,13 +946,13 @@
       <div class="s3-left">
         <div class="s3-top-row">
           <div>
-            <h2 class="h-section" style="font-size: 36px;">КАРТОГРАФИЧЕСКИЙ АНАЛИЗ РФ</h2>
-            <div class="s3-sub">Пул из 20 малых городов обрабатывающей промышленности (≤ 50 тыс. чел.) · Наведите на точку для паспорта</div>
+            <h2 class="h-section" style="font-size: 35px;">КАРТОГРАФИЧЕСКИЙ АНАЛИЗ РФ</h2>
+            <div class="s3-sub">Пул из 30 малых городов по всем 6 отраслям обрабатывающей промышленности (≤ 50 тыс. чел.)</div>
           </div>
           <div class="s3-controls">
-            <button class="map-btn active" data-kit="all">Все (20)</button>
-            <button class="map-btn" data-kit="A">Комплект А</button>
-            <button class="map-btn" data-kit="B">Комплект Б</button>
+            <button class="map-btn active" data-kit="all">Все (30)</button>
+            <button class="map-btn" data-kit="A">Комплект А (6)</button>
+            <button class="map-btn" data-kit="B">Комплект Б (6)</button>
             <button class="map-btn" id="btn-zoom">Европ. часть</button>
           </div>
         </div>
@@ -975,31 +977,45 @@
 
       <div class="s3-right">
         <div>
-          <div class="s3-right-title">ОТРАСЛИ (ВРИ 6.0)</div>
+          <div class="s3-right-title">ВСЕ 6 ОТРАСЛЕЙ (ВРИ 6.0)</div>
           <div class="legend-list">
             <div class="legend-item">
-              <span class="legend-dot" style="background: var(--red);"></span>
+              <span class="legend-dot" style="background: var(--c62);"></span>
               <div class="legend-text">
-                <strong>6.2 · Тяжёлая промышленность (4)</strong>
-                <span>Алапаевск, Верхний Уфалей, Бежецк, Кимры</span>
+                <strong>6.2 · Тяжёлая (4)</strong>
+                <span>Алапаевск, В. Уфалей, Бежецк, Кимры</span>
               </div>
             </div>
             <div class="legend-item">
-              <span class="legend-dot" style="background: var(--amber);"></span>
+              <span class="legend-dot" style="background: var(--c63);"></span>
               <div class="legend-text">
-                <strong>6.3 · Лёгкая промышленность (6)</strong>
-                <span>Ивангород, Вышний Волочёк, Собинка, Южа, Гаврилов-Ям, Никольск</span>
+                <strong>6.3 · Лёгкая (6)</strong>
+                <span>Ивангород, В. Волочёк, Собинка, Южа, Гаврилов-Ям, Никольск</span>
               </div>
             </div>
             <div class="legend-item">
-              <span class="legend-dot" style="background: var(--olive);"></span>
+              <span class="legend-dot" style="background: var(--c64);"></span>
               <div class="legend-text">
-                <strong>6.4 · Пищевая промышленность (5)</strong>
+                <strong>6.4 · Пищевая (5)</strong>
                 <span>Касимов, Черняховск, Моршанск, Мензелинск, Мариинск</span>
               </div>
             </div>
             <div class="legend-item">
-              <span class="legend-dot" style="background: var(--steel);"></span>
+              <span class="legend-dot" style="background: var(--c65);"></span>
+              <div class="legend-text">
+                <strong>6.5 · Нефтехимическая (5)</strong>
+                <span>Сланцы, Рошаль, Уварово, Яровое, Заволжск</span>
+              </div>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot" style="background: var(--c66);"></span>
+              <div class="legend-text">
+                <strong>6.6 · Строительная (5)</strong>
+                <span>Сортавала, Пестово, Нелидово, Тавда, Малая Вишера</span>
+              </div>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot" style="background: var(--c611);"></span>
               <div class="legend-text">
                 <strong>6.11 · Целлюлозно-бумажная (5)</strong>
                 <span>Приозерск, Суоярви, Советск, Красновишерск, Байкальск</span>
@@ -1009,9 +1025,9 @@
         </div>
 
         <div class="kits-section">
-          <h4>Модельные «четвёрки» для отбора</h4>
-          <div class="kit-row"><strong>Комплект А (СЗФО + Тверская обл.):</strong> Бежецк, В. Волочёк, Черняховск, Приозерск.</div>
-          <div class="kit-row"><strong>Комплект Б (контраст по РФ):</strong> Алапаевск, Собинка, Касимов, Советск.</div>
+          <h4>Модельные «шестёрки» (по 1 на отрасль)</h4>
+          <div class="kit-row"><strong>Комплект А (СЗФО):</strong> Бежецк, В. Волочёк, Черняховск, Сланцы, Сортавала, Приозерск.</div>
+          <div class="kit-row"><strong>Комплект Б (по РФ):</strong> Алапаевск, Собинка, Касимов, Рошаль, Тавда, Советск.</div>
         </div>
       </div>
       <div class="s-num">03 / 05</div>
@@ -1099,7 +1115,7 @@
           </thead>
           <tbody>
             <tr>
-              <td class="vri-code-cell"><span class="vri-dot" style="background: var(--red);"></span>6.2</td>
+              <td class="vri-code-cell"><span class="vri-dot" style="background: var(--c62);"></span>6.2</td>
               <td><strong>Тяжёлая промышленность</strong><span class="vri-sub">металлургия, машино-, станкостроение</span></td>
               <td>24, 25, 28–30</td>
               <td>I–III кл.<span class="vri-sub">300–1000 м</span></td>
@@ -1107,7 +1123,7 @@
               <td><em>Brownfield</em>-индустриальный парк, light industrial, технопарк, музейно-выставочные комплексы.</td>
             </tr>
             <tr>
-              <td class="vri-code-cell"><span class="vri-dot" style="background: var(--amber);"></span>6.3</td>
+              <td class="vri-code-cell"><span class="vri-dot" style="background: var(--c63);"></span>6.3</td>
               <td><strong>Лёгкая промышленность</strong><span class="vri-sub">текстиль, одежда, фарфор, стекло</span></td>
               <td>13–15<span class="vri-sub">(21, 23, 26)</span></td>
               <td>III–V кл.<span class="vri-sub">50–300 м</span></td>
@@ -1115,7 +1131,7 @@
               <td>Чистые малые и ремесленные производства, образовательные и общественные центры, жильё.</td>
             </tr>
             <tr>
-              <td class="vri-code-cell"><span class="vri-dot" style="background: var(--olive);"></span>6.4</td>
+              <td class="vri-code-cell"><span class="vri-dot" style="background: var(--c64);"></span>6.4</td>
               <td><strong>Пищевая промышленность</strong><span class="vri-sub">переработка с/х, пиво, ЛВЗ, мельницы</span></td>
               <td>10, 11, 12</td>
               <td>III–V кл.<span class="vri-sub">50–300 м</span></td>
@@ -1123,7 +1139,7 @@
               <td>Локальная и крафтовая переработка, агрорынки, гастрокластеры, туристические пространства.</td>
             </tr>
             <tr>
-              <td class="vri-code-cell"><span class="vri-dot" style="background: #9A9A96;"></span>6.5</td>
+              <td class="vri-code-cell"><span class="vri-dot" style="background: var(--c65);"></span>6.5</td>
               <td><strong>Нефтехимическая</strong><span class="vri-sub">углеводороды, химия, полимеры</span></td>
               <td>19, 20, 22</td>
               <td>I–II кл.<span class="vri-sub">500–1000 м</span></td>
@@ -1131,7 +1147,7 @@
               <td>Экотехнопарки, чистая химия и логистика после санации; буферно-энергетические зоны.</td>
             </tr>
             <tr>
-              <td class="vri-code-cell"><span class="vri-dot" style="background: #9A9A96;"></span>6.6</td>
+              <td class="vri-code-cell"><span class="vri-dot" style="background: var(--c66);"></span>6.6</td>
               <td><strong>Строительная пром.</strong><span class="vri-sub">цемент, кирпич, ЖБИ, деревообработка</span></td>
               <td>16, 23</td>
               <td>I–IV кл.<span class="vri-sub">100–1000 м</span></td>
@@ -1139,7 +1155,7 @@
               <td>Современные стройматериалы, модульное домостроение, строительно-логистические хабы.</td>
             </tr>
             <tr>
-              <td class="vri-code-cell"><span class="vri-dot" style="background: var(--steel);"></span>6.11</td>
+              <td class="vri-code-cell"><span class="vri-dot" style="background: var(--c611);"></span>6.11</td>
               <td><strong>Целлюлозно-бумажная</strong><span class="vri-sub">целлюлоза, бумага, картон</span></td>
               <td>17, 18</td>
               <td>I–III кл.<span class="vri-sub">300–1000 м</span></td>
@@ -1150,7 +1166,7 @@
         </table>
 
         <div class="s5-footer">
-          <strong>Вывод:</strong> опора на все 6 официальных отраслей обрабатывающей промышленности (ВРИ 6.2–6.6, 6.11) исключает субъективность отбора и задаёт единую систему проверки каждой площадки: исходный ресурс → ограничения СЗЗ/ПЗЗ → спрос «город — регион — страна» → оптимальный сценарий.
+          <strong>Вывод:</strong> полная выборка по всем 6 официальным отраслям обрабатывающей промышленности (6 модельных городов из пула 30) исключает субъективность отбора и задаёт единую систему проверки каждой площадки: исходный ресурс → ограничения СЗЗ/ПЗЗ → спрос «город — регион — страна» → оптимальный сценарий.
         </div>
       </div>
       <div class="s-num">05 / 05</div>
@@ -1160,11 +1176,13 @@
 </main>
 
 <script>
-const CITIES = [{"name": "Алапаевск", "region": "Свердловская обл.", "pop": "~35,7 тыс.", "factory": "Алапаевский металлургический завод (АМЗ, 1704)", "status": "Остановлен и обанкрочен в 2018 г., историческое ядро в руинах", "vri": "6.2", "vriName": "Тяжёлая пром.", "x": 260.5, "y": 302.3, "kit": "B", "lx": 9, "ly": -3, "anchor": "start", "showMain": true}, {"name": "Верхний Уфалей", "region": "Челябинская обл.", "pop": "~21,5 тыс.", "factory": "«Уфалейникель» (цветная металлургия)", "status": "Закрыт в 2017 г., население сократилось вдвое", "vri": "6.2", "vriName": "Тяжёлая пром.", "x": 245.5, "y": 314.9, "kit": "", "lx": 9, "ly": 11, "anchor": "start", "showMain": false}, {"name": "Бежецк", "region": "Тверская обл.", "pop": "~20,3 тыс.", "factory": "Завод «Бежецксельмаш» (сельхозмашиностроение)", "status": "Ликвидирован в 2006 г., обширная площадка простаивает", "vri": "6.2", "vriName": "Тяжёлая пром.", "x": 156.3, "y": 226.0, "kit": "A", "lx": 9, "ly": -3, "anchor": "start", "showMain": true}, {"name": "Кимры", "region": "Тверская обл.", "pop": "~38,5 тыс.", "factory": "Савёловский машиностроительный завод (СМЗ)", "status": "Как единый завод закрыт к 2020 г., крупные цеха пустуют", "vri": "6.2", "vriName": "Тяжёлая пром.", "x": 152.0, "y": 234.7, "kit": "", "lx": -9, "ly": 4, "anchor": "end", "showMain": false}, {"name": "Ивангород", "region": "Ленинградская обл.", "pop": "~9,0 тыс.", "factory": "Льнопрядильная и суконная мануфактура Штиглица", "status": "Производство остановлено, часть корпусов заброшена", "vri": "6.3", "vriName": "Лёгкая пром.", "x": 141.4, "y": 182.6, "kit": "", "lx": -9, "ly": 4, "anchor": "end", "showMain": false}, {"name": "Вышний Волочёк", "region": "Тверская обл.", "pop": "~43,5 тыс.", "factory": "Вышневолоцкий ХБК (фабрики Рябушинских)", "status": "Крупное производство утрачено, корпуса полупусты", "vri": "6.3", "vriName": "Лёгкая пром.", "x": 147.4, "y": 219.1, "kit": "A", "lx": -9, "ly": -2, "anchor": "end", "showMain": true}, {"name": "Собинка", "region": "Владимирская обл.", "pop": "~16,0 тыс.", "factory": "Прядильно-ткацкая фабрика «Комавангард»", "status": "Остановлена в 1990–2000-х, классический фабричный город", "vri": "6.3", "vriName": "Лёгкая пром.", "x": 155.8, "y": 251.3, "kit": "B", "lx": -9, "ly": 3, "anchor": "end", "showMain": true}, {"name": "Южа", "region": "Ивановская обл.", "pop": "~12,3 тыс.", "factory": "Южская прядильно-ткацкая фабрика (мануфактура Балина)", "status": "Банкротства и фрагментарные перезапуски", "vri": "6.3", "vriName": "Лёгкая пром.", "x": 167.8, "y": 254.3, "kit": "", "lx": 9, "ly": 4, "anchor": "start", "showMain": false}, {"name": "Гаврилов-Ям", "region": "Ярославская обл.", "pop": "~15,2 тыс.", "factory": "Гаврилов-Ямский льнокомбинат (мануфактура Локалова)", "status": "Обанкрочен в 2010-х, частичная аренда", "vri": "6.3", "vriName": "Лёгкая пром.", "x": 164.3, "y": 241.2, "kit": "", "lx": 9, "ly": 3, "anchor": "start", "showMain": false}, {"name": "Никольск", "region": "Пензенская обл.", "pop": "~19,0 тыс.", "factory": "Завод «Красный гигант» (хрусталь и стекло)", "status": "Полностью остановлен в 2008 г. и ликвидирован", "vri": "6.3", "vriName": "Лёгкая пром.", "x": 166.2, "y": 290.8, "kit": "", "lx": 9, "ly": 4, "anchor": "start", "showMain": false}, {"name": "Касимов", "region": "Рязанская обл.", "pop": "~27,5 тыс.", "factory": "Касимовский ликёро-водочный завод (нач. XX в.)", "status": "Банкрот с 2010 г., полностью остановлен и заброшен", "vri": "6.4", "vriName": "Пищевая пром.", "x": 154.1, "y": 264.0, "kit": "B", "lx": 9, "ly": 7, "anchor": "start", "showMain": true}, {"name": "Черняховск", "region": "Калининградская обл.", "pop": "~35,0 тыс.", "factory": "Пивзавод братьев Бернеккер (XIX–XX вв., ОКН)", "status": "Производство закрыто, корпуса не используются", "vri": "6.4", "vriName": "Пищевая пром.", "x": 83.1, "y": 179.7, "kit": "A", "lx": -7, "ly": 14, "anchor": "end", "showMain": true}, {"name": "Моршанск", "region": "Тамбовская обл.", "pop": "~38,0 тыс.", "factory": "Моршанская табачная фабрика", "status": "Банкрот 2018–2019 гг., производство остановлено", "vri": "6.4", "vriName": "Пищевая пром.", "x": 145.6, "y": 276.6, "kit": "", "lx": -9, "ly": 5, "anchor": "end", "showMain": false}, {"name": "Мензелинск", "region": "Респ. Татарстан", "pop": "~16,0 тыс.", "factory": "Мензелинский ЛВЗ (винокурня Стахеевых)", "status": "Основное производство закрыто и не работает", "vri": "6.4", "vriName": "Пищевая пром.", "x": 210.1, "y": 298.0, "kit": "", "lx": 0, "ly": 14, "anchor": "middle", "showMain": false}, {"name": "Мариинск", "region": "Кемеровская обл.", "pop": "~40,0 тыс.", "factory": "Исторический Мариинский спиртовой комбинат", "status": "Обанкротился в начале 2010-х и прекратил работу", "vri": "6.4", "vriName": "Пищевая пром.", "x": 389.4, "y": 352.8, "kit": "", "lx": 0, "ly": -10, "anchor": "middle", "showMain": true}, {"name": "Приозерск", "region": "Ленинградская обл.", "pop": "~17,9 тыс.", "factory": "Приозерский ЦБК (берег Ладоги и р. Вуоксы)", "status": "Закрыт в нач. 1990-х, крупная прибрежная площадка не освоена", "vri": "6.11", "vriName": "ЦБП", "x": 160.4, "y": 180.1, "kit": "A", "lx": -6, "ly": -10, "anchor": "end", "showMain": true}, {"name": "Суоярви", "region": "Респ. Карелия", "pop": "~6,8 тыс.", "factory": "Суоярвская картонная фабрика (осн. 1927)", "status": "Обанкрочена и ликвидирована, корпуса заброшены", "vri": "6.11", "vriName": "ЦБП", "x": 174.9, "y": 181.7, "kit": "", "lx": 9, "ly": -4, "anchor": "start", "showMain": false}, {"name": "Советск", "region": "Калининградская обл.", "pop": "~38,5 тыс.", "factory": "Советский ЦБЗ (Тильзит, р. Неман)", "status": "Основные мощности закрыты в 2000–2010-х", "vri": "6.11", "vriName": "ЦБП", "x": 87.2, "y": 177.8, "kit": "B", "lx": -6, "ly": -9, "anchor": "end", "showMain": true}, {"name": "Красновишерск", "region": "Пермский край", "pop": "~14,5 тыс.", "factory": "Вишерский ЦБК (нач. 1930-х)", "status": "Обанкрочен и закрыт около 2008 г., резкий отток населения", "vri": "6.11", "vriName": "ЦБП", "x": 252.0, "y": 268.8, "kit": "", "lx": 9, "ly": -3, "anchor": "start", "showMain": true}, {"name": "Байкальск", "region": "Иркутская обл.", "pop": "~12,8 тыс.", "factory": "Байкальский ЦБК (БЦБК)", "status": "Закрыт в 2013 г., демонтаж и мастер-план ВЭБ.РФ (опорный аналог)", "vri": "6.11", "vriName": "ЦБП", "x": 486.4, "y": 393.5, "kit": "", "lx": 9, "ly": 4, "anchor": "start", "showMain": true}];
+const CITIES = [{"name": "Алапаевск", "region": "Свердловская обл.", "pop": "~35,7 тыс.", "factory": "Алапаевский металлургический завод (АМЗ, 1704)", "status": "Остановлен и обанкрочен в 2018 г., историческое ядро в руинах", "vri": "6.2", "vriName": "Тяжёлая пром.", "x": 260.5, "y": 302.3, "kit": "B", "lx": -9, "ly": -3, "anchor": "end", "showMain": true}, {"name": "Верхний Уфалей", "region": "Челябинская обл.", "pop": "~21,5 тыс.", "factory": "«Уфалейникель» (цветная металлургия)", "status": "Закрыт в 2017 г., население сократилось вдвое", "vri": "6.2", "vriName": "Тяжёлая пром.", "x": 245.5, "y": 314.9, "kit": "", "lx": -9, "ly": 10, "anchor": "end", "showMain": false}, {"name": "Бежецк", "region": "Тверская обл.", "pop": "~20,3 тыс.", "factory": "Завод «Бежецксельмаш» (сельхозмашиностроение)", "status": "Ликвидирован в 2006 г., обширная площадка простаивает", "vri": "6.2", "vriName": "Тяжёлая пром.", "x": 156.3, "y": 226.0, "kit": "A", "lx": 9, "ly": -2, "anchor": "start", "showMain": true}, {"name": "Кимры", "region": "Тверская обл.", "pop": "~38,5 тыс.", "factory": "Савёловский машиностроительный завод (СМЗ)", "status": "Как единый завод закрыт к 2020 г., крупные цеха пустуют", "vri": "6.2", "vriName": "Тяжёлая пром.", "x": 152.0, "y": 234.7, "kit": "", "lx": -9, "ly": 4, "anchor": "end", "showMain": false}, {"name": "Ивангород", "region": "Ленинградская обл.", "pop": "~9,0 тыс.", "factory": "Льнопрядильная и суконная мануфактура Штиглица", "status": "Производство остановлено, часть корпусов заброшена", "vri": "6.3", "vriName": "Лёгкая пром.", "x": 141.4, "y": 182.6, "kit": "", "lx": -9, "ly": -4, "anchor": "end", "showMain": false}, {"name": "Вышний Волочёк", "region": "Тверская обл.", "pop": "~43,5 тыс.", "factory": "Вышневолоцкий ХБК (фабрики Рябушинских)", "status": "Крупное производство утрачено, корпуса полупусты", "vri": "6.3", "vriName": "Лёгкая пром.", "x": 147.4, "y": 219.1, "kit": "A", "lx": -9, "ly": -2, "anchor": "end", "showMain": true}, {"name": "Собинка", "region": "Владимирская обл.", "pop": "~16,0 тыс.", "factory": "Прядильно-ткацкая фабрика «Комавангард»", "status": "Остановлена в 1990–2000-х, классический фабричный город", "vri": "6.3", "vriName": "Лёгкая пром.", "x": 155.8, "y": 251.3, "kit": "B", "lx": 9, "ly": -2, "anchor": "start", "showMain": false}, {"name": "Южа", "region": "Ивановская обл.", "pop": "~12,3 тыс.", "factory": "Южская прядильно-ткацкая фабрика (мануфактура Балина)", "status": "Банкротства и фрагментарные перезапуски", "vri": "6.3", "vriName": "Лёгкая пром.", "x": 167.8, "y": 254.3, "kit": "", "lx": 9, "ly": 4, "anchor": "start", "showMain": false}, {"name": "Гаврилов-Ям", "region": "Ярославская обл.", "pop": "~15,2 тыс.", "factory": "Гаврилов-Ямский льнокомбинат (мануфактура Локалова)", "status": "Обанкрочен в 2010-х, частичная аренда", "vri": "6.3", "vriName": "Лёгкая пром.", "x": 164.3, "y": 241.2, "kit": "", "lx": 9, "ly": 3, "anchor": "start", "showMain": false}, {"name": "Никольск", "region": "Пензенская обл.", "pop": "~19,0 тыс.", "factory": "Завод «Красный гигант» (хрусталь и стекло)", "status": "Полностью остановлен в 2008 г. и ликвидирован", "vri": "6.3", "vriName": "Лёгкая пром.", "x": 166.2, "y": 290.8, "kit": "", "lx": 9, "ly": 4, "anchor": "start", "showMain": false}, {"name": "Касимов", "region": "Рязанская обл.", "pop": "~27,5 тыс.", "factory": "Касимовский ликёро-водочный завод (нач. XX в.)", "status": "Банкрот с 2010 г., полностью остановлен и заброшен", "vri": "6.4", "vriName": "Пищевая пром.", "x": 154.1, "y": 264.0, "kit": "B", "lx": 9, "ly": 7, "anchor": "start", "showMain": true}, {"name": "Черняховск", "region": "Калининградская обл.", "pop": "~35,0 тыс.", "factory": "Пивзавод братьев Бернеккер (XIX–XX вв., ОКН)", "status": "Производство закрыто, корпуса не используются", "vri": "6.4", "vriName": "Пищевая пром.", "x": 83.1, "y": 179.7, "kit": "A", "lx": -7, "ly": 14, "anchor": "end", "showMain": true}, {"name": "Моршанск", "region": "Тамбовская обл.", "pop": "~38,0 тыс.", "factory": "Моршанская табачная фабрика", "status": "Банкрот 2018–2019 гг., производство остановлено", "vri": "6.4", "vriName": "Пищевая пром.", "x": 145.6, "y": 276.6, "kit": "", "lx": -9, "ly": 4, "anchor": "end", "showMain": false}, {"name": "Мензелинск", "region": "Респ. Татарстан", "pop": "~16,0 тыс.", "factory": "Мензелинский ЛВЗ (винокурня Стахеевых)", "status": "Основное производство закрыто и не работает", "vri": "6.4", "vriName": "Пищевая пром.", "x": 210.1, "y": 298.0, "kit": "", "lx": 0, "ly": 14, "anchor": "middle", "showMain": false}, {"name": "Мариинск", "region": "Кемеровская обл.", "pop": "~40,0 тыс.", "factory": "Исторический Мариинский спиртовой комбинат", "status": "Обанкротился в начале 2010-х и прекратил работу", "vri": "6.4", "vriName": "Пищевая пром.", "x": 389.4, "y": 352.8, "kit": "", "lx": 0, "ly": -10, "anchor": "middle", "showMain": true}, {"name": "Сланцы", "region": "Ленинградская обл.", "pop": "~33,0 тыс.", "factory": "ОАО «Завод „Сланцы“» (сланце-/нефтехимия, кокс)", "status": "Проходил банкротство, значительная часть мощностей простаивает", "vri": "6.5", "vriName": "Нефтехимическая", "x": 139.0, "y": 183.5, "kit": "A", "lx": -9, "ly": 9, "anchor": "end", "showMain": true}, {"name": "Рошаль", "region": "Московская обл.", "pop": "~21,4 тыс.", "factory": "Рошальский химический комбинат им. А.А. Косякова", "status": "Ликвидирован около 2006 г., на части работают малые химкомпании", "vri": "6.5", "vriName": "Нефтехимическая", "x": 153.0, "y": 253.0, "kit": "B", "lx": -9, "ly": 5, "anchor": "end", "showMain": false}, {"name": "Уварово", "region": "Тамбовская обл.", "pop": "~23,5 тыс.", "factory": "Уваровский химический завод (УХЗ)", "status": "Обанкрочен и ликвидирован в нач. 2000-х, корпуса разрушены", "vri": "6.5", "vriName": "Нефтехимическая", "x": 137.8, "y": 289.0, "kit": "", "lx": -9, "ly": 5, "anchor": "end", "showMain": false}, {"name": "Яровое", "region": "Алтайский край", "pop": "~16,0 тыс.", "factory": "«Алтайхимпром» им. Г.С. Верещагина", "status": "Градообразующий завод пришёл в упадок на фоне курортного туризма", "vri": "6.5", "vriName": "Нефтехимическая", "x": 333.5, "y": 378.3, "kit": "", "lx": 0, "ly": 14, "anchor": "middle", "showMain": true}, {"name": "Заволжск", "region": "Ивановская обл.", "pop": "~8,8 тыс.", "factory": "Заволжский химический завод им. М.В. Фрунзе (ЗХЗ)", "status": "Ликвидирован в нач. 2010-х, острая проблема накопленного вреда", "vri": "6.5", "vriName": "Нефтехимическая", "x": 174.3, "y": 248.2, "kit": "", "lx": 9, "ly": -2, "anchor": "start", "showMain": false}, {"name": "Сортавала", "region": "Респ. Карелия", "pop": "~14,8 тыс.", "factory": "Советский лесозавод / мебельно-лыжный комбинат", "status": "Юрлица ликвидированы, промплощадки утратили прежний профиль", "vri": "6.6", "vriName": "Строительная пром.", "x": 167.2, "y": 178.1, "kit": "A", "lx": 9, "ly": -6, "anchor": "start", "showMain": true}, {"name": "Пестово", "region": "Новгородская обл.", "pop": "~13,8 тыс.", "factory": "Бывший Пестовский лесокомбинат (ДОК)", "status": "Моногород; советский ДОК обанкрочен, сохранилась база домостроения", "vri": "6.6", "vriName": "Строительная пром.", "x": 159.3, "y": 217.1, "kit": "", "lx": 9, "ly": -4, "anchor": "start", "showMain": false}, {"name": "Нелидово", "region": "Тверская обл.", "pop": "~17,5 тыс.", "factory": "Нелидовский ДОК, завод ЖБИ, кирпичный завод", "status": "Часть советских мощностей стройиндустрии закрыта и простаивает", "vri": "6.6", "vriName": "Строительная пром.", "x": 130.8, "y": 220.6, "kit": "", "lx": -9, "ly": 4, "anchor": "end", "showMain": false}, {"name": "Тавда", "region": "Свердловская обл.", "pop": "~31,8 тыс.", "factory": "Тавдинский деревообрабатывающий комбинат (ДОК)", "status": "Юрлица ликвидированы, обширные площади у ж/д и реки заброшены", "vri": "6.6", "vriName": "Строительная пром.", "x": 278.1, "y": 308.1, "kit": "B", "lx": 9, "ly": 4, "anchor": "start", "showMain": true}, {"name": "Малая Вишера", "region": "Новгородская обл.", "pop": "~9,4 тыс.", "factory": "Стекольный завод братьев Курженковых", "status": "Крупное производство свёрнуто, узел на главном ходу СПб — Москва", "vri": "6.6", "vriName": "Строительная пром.", "x": 149.4, "y": 201.7, "kit": "", "lx": -9, "ly": 3, "anchor": "end", "showMain": false}, {"name": "Приозерск", "region": "Ленинградская обл.", "pop": "~17,9 тыс.", "factory": "Приозерский ЦБК (берег Ладоги и р. Вуоксы)", "status": "Закрыт в нач. 1990-х, крупная прибрежная площадка не освоена", "vri": "6.11", "vriName": "ЦБП", "x": 160.4, "y": 180.1, "kit": "A", "lx": -6, "ly": -11, "anchor": "end", "showMain": false}, {"name": "Суоярви", "region": "Респ. Карелия", "pop": "~6,8 тыс.", "factory": "Суоярвская картонная фабрика (осн. 1927)", "status": "Обанкрочена и ликвидирована, корпуса заброшены", "vri": "6.11", "vriName": "ЦБП", "x": 174.9, "y": 181.7, "kit": "", "lx": 9, "ly": 5, "anchor": "start", "showMain": false}, {"name": "Советск", "region": "Калининградская обл.", "pop": "~38,5 тыс.", "factory": "Советский ЦБЗ (Тильзит, р. Неман)", "status": "Основные мощности закрыты в 2000–2010-х", "vri": "6.11", "vriName": "ЦБП", "x": 87.2, "y": 177.8, "kit": "B", "lx": -6, "ly": -9, "anchor": "end", "showMain": true}, {"name": "Красновишерск", "region": "Пермский край", "pop": "~14,5 тыс.", "factory": "Вишерский ЦБК (нач. 1930-х)", "status": "Обанкрочен и закрыт около 2008 г., резкий отток населения", "vri": "6.11", "vriName": "ЦБП", "x": 252.0, "y": 268.8, "kit": "", "lx": 9, "ly": -3, "anchor": "start", "showMain": true}, {"name": "Байкальск", "region": "Иркутская обл.", "pop": "~12,8 тыс.", "factory": "Байкальский ЦБК (БЦБК)", "status": "Закрыт в 2013 г., демонтаж и мастер-план ВЭБ.РФ (опорный аналог)", "vri": "6.11", "vriName": "ЦБП", "x": 486.4, "y": 393.5, "kit": "", "lx": 9, "ly": 4, "anchor": "start", "showMain": true}];
 const VRI_COLORS = {
   '6.2': '#AE2120',
   '6.3': '#C47A1C',
-  '6.4': '#879424',
+  '6.4': '#7D8B24',
+  '6.5': '#76547B',
+  '6.6': '#7A6352',
   '6.11': '#3D647A'
 };
 
@@ -1253,7 +1271,7 @@ function renderCities(activeKit = 'all') {
 
     const core = document.createElementNS(svgNS, 'circle');
     core.setAttribute('class', 'core');
-    core.setAttribute('r', isZoomed ? (isFeatured ? '2.9' : '2.2') : (isFeatured ? '5.6' : '4.2'));
+    core.setAttribute('r', isZoomed ? (isFeatured ? '2.8' : '2.1') : (isFeatured ? '5.4' : '4.0'));
     core.setAttribute('fill', color);
     g.appendChild(core);
 

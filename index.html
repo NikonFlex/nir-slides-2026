@@ -542,72 +542,97 @@
     color: var(--ink);
   }
 
-  /* ========== SLIDE 4: LEGAL & PROBLEM (PURE КТ1 SLIDE 6) ========== */
-  .s4-left {
+  /* ========== SLIDE 4: 3-STEP PROGRESSION (ACTUALITY -> LEGAL -> PROBLEM) ========== */
+  .s4-body {
     position: absolute;
-    top: 71px; left: 0; width: 826px; bottom: 0;
-    padding: 28px 46px 26px 64px;
-    display: flex;
-    flex-direction: column;
+    top: 71px; left: 0; right: 0; bottom: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
   }
-  .s4-right {
-    position: absolute;
-    top: 71px; right: 0; width: 454px; bottom: 0;
-    background: var(--ink);
-    color: var(--bg);
-    padding: 38px 46px 34px 40px;
+  .s4-col {
+    padding: 36px 42px 34px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
   }
-  .npa-list {
-    display: flex;
-    flex-direction: column;
-    margin-top: 22px;
+  .s4-col.c1 {
+    background: var(--bg);
+    padding-left: 64px;
   }
-  .npa-item {
-    padding: 13px 0;
-    border-top: 1px solid var(--line);
-    font-size: 13.2px;
-    line-height: 1.48;
-    color: var(--body);
+  .s4-col.c2 {
+    background: var(--panel);
   }
-  .npa-item:first-child {
-    border-top: none;
-    padding-top: 0;
-  }
-  .npa-item strong {
-    color: var(--ink);
-    font-weight: 700;
-  }
-  .s4-right h3 {
-    font-family: 'Oswald', sans-serif;
-    font-size: 28px;
-    font-weight: 700;
-    letter-spacing: 0.04em;
+  .s4-col.c3 {
+    background: var(--ink);
     color: var(--bg);
-    margin-bottom: 24px;
+    padding-right: 64px;
   }
-  .s4-prob-list {
+  .s4-step {
+    font-family: 'Oswald', sans-serif;
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--ink);
+    opacity: 0.16;
+    margin-bottom: 10px;
+  }
+  .s4-col.c3 .s4-step {
+    color: var(--bg);
+    opacity: 0.24;
+  }
+  .s4-ch {
+    font-family: 'Oswald', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 24px;
+    line-height: 1.1;
+  }
+  .s4-col.c3 .s4-ch {
+    color: var(--bg);
+  }
+  .s4-blocks {
     display: flex;
     flex-direction: column;
     gap: 20px;
   }
-  .s4-prob-list p {
-    font-size: 14.5px;
+  .s4-block strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 4px;
+    line-height: 1.35;
+  }
+  .s4-block p {
+    font-size: 13.4px;
+    line-height: 1.5;
+    color: var(--body);
+  }
+  .s4-col.c3 .s4-block p {
+    font-size: 14px;
     line-height: 1.54;
     color: #E2E2DF;
   }
-  .s4-prob-list strong {
+  .s4-col.c3 .s4-block p strong {
+    display: inline;
     color: var(--bg);
-    font-weight: 700;
+    font-size: inherit;
+    margin: 0;
   }
-  .s4-conclusion {
-    border-top: 1.5px solid rgba(251,251,250,0.75);
-    padding-top: 18px;
-    font-size: 13.2px;
-    line-height: 1.5;
-    color: #D8D8D4;
+  .s4-foot {
+    border-top: 2px solid var(--ink);
+    padding-top: 16px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.46;
+    color: var(--ink);
+  }
+  .s4-col.c3 .s4-foot {
+    border-top-color: rgba(251,251,250,0.65);
+    color: var(--bg);
   }
 
   /* ========== SLIDE 5: 6 VRI INDUSTRIES (CLEAN ARCHITECTURAL TABLE) ========== */
@@ -956,7 +981,7 @@
     </div>
   </section>
 
-  <!-- ==================== SLIDE 4: LEGAL & PROBLEM (PURE КТ1 SLIDE 6) ==================== -->
+  <!-- ==================== SLIDE 4: ACTUALITY, LEGAL & PROBLEM ==================== -->
   <section class="slide-shell" data-slide="4">
     <div class="slide-canvas">
       <div class="s-header">
@@ -965,44 +990,64 @@
         <div class="s-rule"></div>
       </div>
 
-      <div class="s4-left">
-        <h2 class="h-section">АКТУАЛЬНОСТЬ ИССЛЕДОВАНИЯ</h2>
-
-        <div class="npa-list">
-          <div class="npa-item">
-            <strong>Указ Президента РФ от 07.05.2024 № 309</strong> — национальная цель «комфортная и безопасная среда для жизни»: повышение качества среды в опорных населённых пунктах на 30% к 2030 г. и на 60% к 2036 г. Депрессивные промзоны малых городов становятся прямым резервом роста качества среды
+      <div class="s4-body">
+        <div class="s4-col c1">
+          <div>
+            <div class="s4-step">01</div>
+            <h2 class="s4-ch">АКТУАЛЬНОСТЬ</h2>
+            <div class="s4-blocks">
+              <div class="s4-block">
+                <strong>Указ Президента РФ № 309 (07.05.2024)</strong>
+                <p>Повышение качества среды в опорных населённых пунктах на +30% к 2030 г. и +60% к 2036 г. — бывшие промзоны малых городов становятся прямым резервом роста качества среды</p>
+              </div>
+              <div class="s4-block">
+                <strong>Стратегия пространственного развития РФ № 4146-р (28.12.2024)</strong>
+                <p>Деконцентрация экономики и укрепление малых городов как опорных центров — выбор функции площадки проверяется на уровнях «город — регион — страна»</p>
+              </div>
+            </div>
           </div>
-
-          <div class="npa-item">
-            <strong>Стратегия пространственного развития РФ (Распоряжение Правительства РФ от 28.12.2024 № 4146-р)</strong> — деконцентрация экономики и укрепление малых и средних городов как опорных центров. Выбор функции промплощадки должен проверяться на уровнях «город — регион — страна»
-          </div>
-
-          <div class="npa-item">
-            <strong>ФЗ от 31.12.2014 № 488-ФЗ и Постановление Правительства РФ № 794</strong> — механизмы и господдержка индустриальных парков формата <em>brownfield</em> на базе существующих сетей. Подтверждают целесообразность сохранения и модернизации производственной функции
-          </div>
-
-          <div class="npa-item">
-            <strong>Градостроительный кодекс РФ (гл. 10, ст. 65) и Нацпроект «Инфраструктура для жизни» / ФКГС</strong> — механизм КРТ нежилой застройки и конкурс комфортной среды малых городов дают инструменты частичной или полной рефункционализации при утрате производственного спроса
-          </div>
-
-          <div class="npa-item">
-            <strong>ГрК РФ (ст. 35, 37), Приказ Росреестра № П/0412 (ВРИ 6.0), СП 42.13330.2016, СанПиН 2.2.1/2.1.1.1200-03</strong> — закрепляют 6 официальных отраслей обрабатывающей промышленности, нормы зонирования и 5 классов СЗЗ (50–1000 м), задавая нормативную сетку типологии
-          </div>
-        </div>
-      </div>
-
-      <div class="s4-right">
-        <div>
-          <h3>ПРОБЛЕМА</h3>
-          <div class="s4-prob-list">
-            <p>Правовые механизмы преобразования (КРТ, <em>brownfield</em>-парки, ФКГС) существуют, но работают там, где есть высокий инвестиционный спрос — в крупных агломерациях</p>
-            <p>В малых городах до 50 тыс. жителей закрытые предприятия обрабатывающей промышленности формируют пространственные и инженерные барьеры, усиливая отток населения</p>
-            <p>Нет научно обоснованной отраслевой типологии и методики, позволяющей выбрать оптимальный сценарий: <strong>реиндустриализацию</strong>, <strong>гибрид</strong> или <strong>рефункционализацию</strong></p>
-          </div>
+          <div class="s4-foot">Федеральная стратегия прямо задаёт запрос на преобразование промтерриторий малых городов</div>
         </div>
 
-        <div class="s4-conclusion">
-          Государственная политика РФ одновременно поддерживает и сохранение производства, и рефункционализацию — требуется системная градостроительная методика их обоснованного выбора
+        <div class="s4-col c2">
+          <div>
+            <div class="s4-step">02</div>
+            <h2 class="s4-ch">ПРАВОВЫЕ МЕХАНИЗМЫ</h2>
+            <div class="s4-blocks">
+              <div class="s4-block">
+                <strong>ФЗ № 488-ФЗ и ПП РФ № 794</strong>
+                <p>Поддержка индустриальных парков <em>brownfield</em> — вектор реиндустриализации и модернизации производств</p>
+              </div>
+              <div class="s4-block">
+                <strong>ГрК РФ (гл. 10, ст. 65) и ФКГС</strong>
+                <p>КРТ нежилой застройки и конкурс малых городов — вектор частичной или полной рефункционализации</p>
+              </div>
+              <div class="s4-block">
+                <strong>Приказ № П/0412, СП 42.13330, СанПиН</strong>
+                <p>6 официальных кодов обрабатывающей промышленности (ВРИ 6.0) и 5 классов СЗЗ (50–1000 м)</p>
+              </div>
+            </div>
+          </div>
+          <div class="s4-foot">Законодательство поддерживает сразу два вектора — сохранение производства и смену функции</div>
+        </div>
+
+        <div class="s4-col c3">
+          <div>
+            <div class="s4-step">03</div>
+            <h2 class="s4-ch">ПРОБЛЕМА</h2>
+            <div class="s4-blocks">
+              <div class="s4-block">
+                <p>Правовые механизмы (КРТ, <em>brownfield</em>-парки, ФКГС) работают там, где есть высокий спрос — в крупных агломерациях</p>
+              </div>
+              <div class="s4-block">
+                <p>В малых городах до 50 тыс. чел. закрытые обрабатывающие предприятия образуют пространственные и инженерные барьеры, усиливая отток населения</p>
+              </div>
+              <div class="s4-block">
+                <p>Отсутствует отраслевая типология и градостроительная методика выбора между <strong>реиндустриализацией</strong>, <strong>гибридом</strong> и <strong>рефункционализацией</strong></p>
+              </div>
+            </div>
+          </div>
+          <div class="s4-foot">Вывод: требуется системная методика выбора перспективного функционального наполнения для конкретного малого города</div>
         </div>
       </div>
       <div class="s-num on-dark">04 / 05</div>
